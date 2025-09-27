@@ -5,6 +5,6 @@
     Jie Lin, Juan Du, Huake Wang
 
 <p align="center">
-  <img src="DS-Stereo/DS-Stereo.png" alt="DS-Stereo" width="600">
+  <img src="DS-Stereo/DS-Stereo.png" alt="DS-Stereo" width="800">
 </p>
 
