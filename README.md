@@ -12,7 +12,7 @@ Accepted by IEEE Robotics and Automation Letters, 2025
 </p>
 <p align="center">
   <a href="">
-    <img src="DS-Stereo/DS-Stereo.png" alt="Logo" width="90%">
+    <img src="DS-Stereo/DS-Stereo.png">
   </a>
 </p>
 
