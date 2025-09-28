@@ -9,8 +9,8 @@
 
 # How to use
 ## Download Pretrained Weights
-Pretrained models can be downloaded from:\\
-* [Google Drive](https://drive.google.com/drive/folders/1w2hcD8DSnBldDKBz_1SuT4cAJfAGc6Qj?usp=drive_link).
+Pretrained models can be downloaded from:[Google Drive](https://drive.google.com/drive/folders/1w2hcD8DSnBldDKBz_1SuT4cAJfAGc6Qj?usp=drive_link).
+Then download the pretrained weights and locate under the `./pretrained_models` directory.
 ```
 |----/pretrained_models
      |----sceneflow.pth
