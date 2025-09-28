@@ -105,7 +105,7 @@ To train on Scene Flow, run
 python train_stereo.py --logdir ./checkpoints/sceneflow
 ```
 
-To train on KITTI, run
+To finetune on KITTI, run
 ```
 python train_stereo.py --logdir ./checkpoints/vkitti2 --restore_ckpt ./pretrained_models/sceneflow.pth --train_datasets vkitti2 --num_steps 60000
 python train_stereo.py --logdir ./checkpoints/kitti --restore_ckpt ./checkpoints/vkitti2.pth --train_datasets kitti --num_steps 60000
@@ -118,25 +118,25 @@ python train_stereo.py --logdir ./checkpoints/middlebury_finetune --restore_ckpt
 ```
 
 ## Evaluation
-To evaluate ds-stereo on SceneFlow, run
+To evaluate DS-Stereo on SceneFlow, run
 ```
 python evaluate_stereo.py --restore_ckpt ./pretrained_models/sceneflow.pth --dataset sceneflow
 ```
 
-To evaluate ds-stereo on KITTI2012, run
+To evaluate DS-Stereo on KITTI2012, run
 ```
 python save_disp_kitti12.py --restore_ckpt ./pretrained_models/kitti.pth
 ```
-Then submit the output results to the dataset leaderboard (https://www.cvlibs.net/datasets/kitti/user_login.php) for evaluation.
+Then submit the output results to the [KITTI2012 dataset leaderboard](https://www.cvlibs.net/datasets/kitti/user_login.php) for evaluation.
 
-To evaluate ds-stereo on KITTI2015, run
+To evaluate DS-Stereo on KITTI2015, run
 ```
 python save_disp_kitti15.py  --restore_ckpt ./pretrained_models/kitti.pth
 ```
-Then submit the output results to the dataset leaderboard (https://www.cvlibs.net/datasets/kitti/user_login.php) for evaluation.
+Then submit the output results to the [KITTI2015 dataset leaderboard](https://www.cvlibs.net/datasets/kitti/user_login.php) for evaluation.
 
-To evaluate ds-stereo on Middlebury, run
+To evaluate DS-Stereo on Middlebury, run
 ```
 python save_disp_middlebury.py --restore_ckpt ./pretrained_models/middlebury.pth --max_disp 864
 ```
-Then submit the output results to the dataset leaderboard (https://vision.middlebury.edu/stereo/eval3/) for evaluation.
+Then submit the output results to the [MIDDLEBURY dataset leaderboard](https://vision.middlebury.edu/stereo/eval3/) for evaluation.
