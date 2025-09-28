@@ -10,6 +10,7 @@
 # How to use
 ## Download Pretrained Weights
 Pretrained models can be downloaded from:[Google Drive](https://drive.google.com/drive/folders/1w2hcD8DSnBldDKBz_1SuT4cAJfAGc6Qj?usp=drive_link).
+
 Then download the pretrained weights and locate under the `./pretrained_models` directory.
 ```
 |----/pretrained_models
@@ -30,6 +31,7 @@ You will need to download the required datasets
 * [InStereo2K](https://github.com/YuhuaXu/StereoDataset)
 * [Sintel Stereo](http://sintel.is.tue.mpg.de/stereo)
 * [HR-VS](https://drive.google.com/file/d/1SgEIrH_IQTKJOToUwR1rx4-237sThUqX/view)
+  
 By default `core/stereo_datasets.py` will search for the datasets in these locations:
 ```
 |----/data
