@@ -123,17 +123,20 @@ To evaluate DS-Stereo on SceneFlow, run
 python evaluate_stereo.py --restore_ckpt ./pretrained_models/sceneflow.pth --dataset sceneflow
 ```
 
+
 To evaluate DS-Stereo on KITTI2012, run
 ```
 python save_disp_kitti12.py --restore_ckpt ./pretrained_models/kitti.pth
 ```
 Then submit the output results to the [KITTI2012 dataset leaderboard](https://www.cvlibs.net/datasets/kitti/user_login.php) for evaluation.
 
+
 To evaluate DS-Stereo on KITTI2015, run
 ```
 python save_disp_kitti15.py  --restore_ckpt ./pretrained_models/kitti.pth
 ```
 Then submit the output results to the [KITTI2015 dataset leaderboard](https://www.cvlibs.net/datasets/kitti/user_login.php) for evaluation.
+
 
 To evaluate DS-Stereo on Middlebury, run
 ```
